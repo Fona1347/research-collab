@@ -44,3 +44,13 @@ global Python paths.
 Use `capture_inputs` before loading; omitting it can only check integrity during
 export and is recorded as `export-only`. Data are never copied into the shared skill.
 Call `verify-bundle` for checksum verification and inspect previews separately.
+
+## Optional EasyPlot check
+
+For an existing EasyPlot workflow, retain its `publication_context()` and
+layout helpers, then pass the figure to `export_and_audit` inside that context.
+To check integration, pass `--easyplot TRUSTED_DIRECTORY` to the demo. This
+executes the selected directory's `scripts/easyplot_py.py` as Python code.
+Only use a trusted local installation. The example records the helper and
+synthetic input hashes. It does not install EasyPlot or change the global
+Python search path.
