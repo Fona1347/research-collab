@@ -1,0 +1,4 @@
+interface:
+  display_name: "PI Card"
+  short_description: "Build DOI-verified research group profiles and comparisons"
+  default_prompt: "Use $pi-card to build a research group dossier with a separate DOI ledger."

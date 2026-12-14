@@ -13,6 +13,8 @@
 | literature-fulltext-acquisition | standalone skill module | Experimental Skill and guarded wrapper; upstream runtimes excluded |
 | insight | standalone skill module | V2.5 source, including on-demand English academic prose (`references/english-prose.md`), non-experimental paradigm calibration, bundled decision-interaction rules, and its [method attribution](../skills/insight/references/sources.md) |
 | md-citation | standalone skill module | V2.0 dependency-free academic Markdown citation engine (`scripts/citation_tool.py`), 7 bibliography styles with persistent user-configurable defaults, verified trailing clickable source links, Schemes A–F conversion (GFM footnotes + compatible fallbacks), and synthetic regression tests |
+| human-brief | HySkills | Executive briefing instructions. Personal activation rules remain separate. |
+| pi-card | HySkills | v3.1.0 bilingual dossier workflow, verification scripts, templates and synthetic tests. Local workspaces and reports are excluded. |
 
 Standalone development histories remain separate from this collection. Exact local paths,
 private migration logs, and local workspace fixtures are intentionally excluded.

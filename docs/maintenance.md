@@ -101,8 +101,22 @@ not part of validation. Its portable guard tests use fake local executables.
 
 Old repositories retain their history, stashes and uncommitted changes. Migration
 pointer files identify this repository as the future development location.
-Changes are committed on a task branch and reviewed by PR. Push that branch for
-review; merging and publishing a Release are separate actions. No force push is needed.
+
+### Pull request workflow
+
+1. Start a short-lived task branch from an up-to-date main. Run the affected
+   offline checks and review the staged diff for unintended or private files.
+2. Commit the reviewed changes, push the task branch and open a pull request
+   against main. Include the user-visible impact, test results and any skips.
+3. Wait for CI on the latest PR commit to pass, including both Ubuntu and Windows.
+   Resolve review feedback and conflicts. After any new push, verify the new
+   commit again before using Squash and merge.
+4. Confirm the merge on GitHub, then switch to main and fast-forward from
+   origin/main. Verify the merge is present locally. Remove the remote and local
+   task branches only if they still point to the reviewed commit and contain
+   no additional work. Preserve unrelated changes and branches.
+
+Publishing a GitHub Release is a separate decision.
 
 ## Coverage and limits
 

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add `human-brief` for evidence-based decision briefs and `pi-card` for bilingual research group dossiers, including offline regression tests for the latter.
+
 - Add unified `--id-prefix` (`--fn-prefix` alias) and `--preset chat-gfm` to `md-citation` for shared-DOM multi-turn chat isolation across Schemes A–D (`[^c<ts><rand>-1]` and `#ref-<prefix>1` while rendering visually as `1, 2, 3...`), with lossless prefix stripping back to bare `[^1]`/`#ref-1` on `convert`, uniform-prefix enforcement and prefixed hygiene checks in `verify`, and updated file-vs-chat guidance and regression tests.
 - Rename `typora-citation` to `md-citation` to reflect host-neutral Markdown citation support across GFM-footnote environments (Google Antigravity, Typora, Obsidian, GitHub/GitLab) and fallback Schemes B–F, updating presets (`md-*`), workspace config discovery (`.md-citation.json` with `.typora-citation.json` fallback), and documentation.
 - Add `md-citation` (V2.0, originally `typora-citation`) for academic Markdown citation formatting, multi-scheme conversion (`A`–`F`, defaulting to GFM jump-and-return footnotes `[^1]` with B–F fallbacks), and deterministic QA verification: adds 7 bibliography styles (`ieee` built-in default, `gbt7714`, `nature`, `apa`, `vancouver`, `acs`, `chicago`) with user-configurable persistent defaults (`config` subcommand writing skill `config/local.json` or workspace `.md-citation.json`), verified clickable trailing source hyperlinks (`[DOI](...)`, `[arXiv](...)`, `[Website](...)`, or custom `--link-label`), lossless cross-style round-trip conversion, trailing-link/DOI-mismatch QA checks, and offline synthetic regression coverage (`--component citation`).
