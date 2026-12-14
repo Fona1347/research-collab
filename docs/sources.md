@@ -8,7 +8,7 @@
 | research-opportunity-mapper-quick | standalone skill module | Current independent Skill; portable example paths |
 | research-lookup-enhanced | standalone skill module | Current source, tests and parser adapter |
 | sciverse-research | standalone skill module | Source plus the installed selection boundary |
-| sci-plot | standalone skill module | Current working source and bundled src runtime |
+| sci-plot | standalone skill module | Bundled runtime with optional polarization and styling examples adapted from the shared Sci-Plot deployment. External helper code and solver data are excluded. |
 | zotero-literature-note | standalone skill module | Public-ready canonical Skill and its copyright notice |
 | literature-fulltext-acquisition | standalone skill module | Experimental Skill and guarded wrapper; upstream runtimes excluded |
 | insight | standalone skill module | V2.5 source, including on-demand English academic prose (`references/english-prose.md`), non-experimental paradigm calibration, bundled decision-interaction rules, and its [method attribution](../skills/insight/references/sources.md) |

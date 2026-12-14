@@ -59,6 +59,12 @@ layout read-only; it does not load or solve an external solver model. See
 `field-data.md` for its explicit keys/normalization and adapt these before using a
 different export.
 
+For an exported x-z polarization field, use `--comsol FILE.npz` with the
+[polarization layout](field-data.md#comsol-polarization-example). Add
+`--easyplot TRUSTED_DIRECTORY` to exercise an existing
+[style helper](custom-matplotlib.md#optional-easyplot-check). Both are optional
+and can run alongside the velocity example. Each writes a distinct bundle.
+
 Use a fresh directory for each run, inspect all representative PNGs, render PDF
 previews with existing `pdftoppm`, then record reviews. Retain only synthetic data
 in distributable examples. Host paths, validation reports and real research figures

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Sci-Plot 0.3.1 adds optional COMSOL polarization NPZ and EasyPlot style examples with offline adapter tests. The generic vector-field example remains available.
+
 - Add `human-brief` for evidence-based decision briefs and `pi-card` for bilingual research group dossiers, including offline regression tests for the latter.
 
 - Add unified `--id-prefix` (`--fn-prefix` alias) and `--preset chat-gfm` to `md-citation` for shared-DOM multi-turn chat isolation across Schemes A–D (`[^c<ts><rand>-1]` and `#ref-<prefix>1` while rendering visually as `1, 2, 3...`), with lossless prefix stripping back to bare `[^1]`/`#ref-1` on `convert`, uniform-prefix enforcement and prefixed hygiene checks in `verify`, and updated file-vs-chat guidance and regression tests.

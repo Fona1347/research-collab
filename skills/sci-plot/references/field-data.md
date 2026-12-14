@@ -63,3 +63,28 @@ Nonrectangular/unstructured meshes require a domain-aware triangulation or other
 adapter. Do not fill geometry holes or reshape a finite-element mesh into a
 rectangle. Native MPH loading, exports from live models and solving are outside
 this exported-data helper.
+
+## COMSOL polarization example
+
+The `--comsol` demo expects an already exported x-z rectangle. The sample
+convention uses metre coordinates `x_m` and `z_m`, dimensionless time `tau`,
+and two components `P1`, `P2` **already normalized by P0**. These names are
+specific to this example. Confirm the export convention before using them.
+For raw polarization or different units, use the general adapter above and
+supply the correct labels.
+
+```python
+from sci_plot.fields import load_comsol_polarization, plot_field
+
+field = load_comsol_polarization(source, time_index=0)
+mesh, settings = plot_field(ax, field, components=("u", "v"), color="direction")
+ax.set_ylabel("z (nm)")
+```
+
+The demo selects the last frame. The Python helper requires an explicit index.
+It accepts time vectors or time-by-node values constant across each row,
+converts coordinates to nm, rounds them to ten decimal places and merges only
+identical duplicate samples. It maps P1 to the horizontal component and P2
+to the vertical component. Direction is atan2(P2, P1) divided by pi, masked
+at zero magnitude. Magnitude is hypot(P1, P2). No interpolation or solver
+access is required.

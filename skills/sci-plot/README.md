@@ -7,7 +7,7 @@ SciencePlots 是默认启用的核心样式依赖，并通过 `no-latex` 兼容�
 
 本次版本的重点变化见 [CHANGELOG.md](CHANGELOG.md)。
 
-0.3.0 同时作为共享科研绘图入口：常用图使用 JSON 规格，复杂统计图、机器学习评估、
+0.3.1 同时作为共享科研绘图入口：常用图使用 JSON 规格，复杂统计图、机器学习评估、
 二维场和 3D 图使用 Python。两条路径共用 `export_and_audit`，交付图片、输入/代码/
 输出哈希及检查记录。现有自定义 Matplotlib Figure 可以直接接入，无需重写样式。
 
@@ -22,6 +22,20 @@ SciencePlots 是默认启用的核心样式依赖，并通过 `no-latex` 兼容�
 > 本 README 只服务于开发者和维护者。Agent 的运行契约以
 > [SKILL.md](SKILL.md) 和 `references/` 为准。维护源码位于集合仓库的
 > skills/sci-plot；安装副本由集合工具生成。
+
+## 可选示例
+
+在技能目录运行，输出目录须尚未创建。省略可选参数即可使用内置合成数据。
+
+```powershell
+python scripts/demo_workflow.py --output-root demo-output
+python scripts/demo_workflow.py --output-root polarization-demo --comsol exported.npz
+python scripts/demo_workflow.py --output-root style-demo --easyplot "<trusted-easyplot-directory>"
+```
+
+- `--comsol` 只读已导出的矩形网格 NPZ，取最后一个时间点绘制极化方向和幅值。坐标从米换算为纳米，P1、P2 应已除以 P0。该示例不打开或求解 MPH 文件。字段约定见[场数据说明](references/field-data.md)。
+- `--field-npz` 保留原有速度场示例。可与上述参数组合使用，各组图分别导出。
+- `--easyplot` 会执行指定目录中可信的本地样式脚本。未指定时无需 EasyPlot。已有 Figure 的用法见[自定义绘图](references/custom-matplotlib.md)。
 
 ## 第一次使用：从示例数据生成科研图
 
