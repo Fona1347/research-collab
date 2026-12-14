@@ -53,17 +53,13 @@ previews. Request approval before installing missing dependencies, with exact
 source/version, command and environment. Never silently upgrade a working runtime.
 
 `scripts/demo_workflow.py --output-root NEW_DIRECTORY` creates clearly labelled
-synthetic table, distribution, classification and vector-field figures. Optional
-`--field-npz EXISTING_FIELDS_NPZ` verifies a documented rectangular vector-field NPZ
-layout read-only; it does not load or solve an external solver model. See
-`field-data.md` for its explicit keys/normalization and adapt these before using a
-different export.
+synthetic table, distribution, classification and vector-field figures. Two optional checks can run together.
 
-For an exported x-z polarization field, use `--comsol FILE.npz` with the
-[polarization layout](field-data.md#comsol-polarization-example). Add
-`--easyplot TRUSTED_DIRECTORY` to exercise an existing
-[style helper](custom-matplotlib.md#optional-easyplot-check). Both are optional
-and can run alongside the velocity example. Each writes a distinct bundle.
+- `--field-npz FILE.npz` draws the last frame of the [velocity example](field-data.md#rectangular-scalarvector-fields)
+  with metre coordinates `x_m`, `y_m`, velocities `vx`, `vy` in m/s and time `t`.
+  Use a project script with explicit mappings for other layouts.
+- `--easyplot TRUSTED_DIRECTORY` exercises an existing
+  [style helper](custom-matplotlib.md#optional-easyplot-check).
 
 Use a fresh directory for each run, inspect all representative PNGs, render PDF
 previews with existing `pdftoppm`, then record reviews. Retain only synthetic data

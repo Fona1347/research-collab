@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Sci-Plot 0.3.1 adds optional COMSOL polarization NPZ and EasyPlot style examples with offline adapter tests. The generic vector-field example remains available.
+- Sci-Plot 0.3.2 keeps solver-specific field mappings in project scripts. Use `load_npz_field` with explicit keys, units and frame selection. The optional EasyPlot check remains available.
 
 - Add `human-brief` for evidence-based decision briefs and `pi-card` for bilingual research group dossiers, including offline regression tests for the latter.
 
