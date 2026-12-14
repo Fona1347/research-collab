@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Brief"
+  short_description: "Turn research findings into a concise decision brief"
+  default_prompt: "Use $human-brief to summarize the evidence, limitations and next decision."

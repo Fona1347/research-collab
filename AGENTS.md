@@ -17,4 +17,6 @@
   regression. Ordinary tests generate synthetic fixtures in the test directory.
 - Do not modify archived projects except a migration pointer. Do not modify
   other Skills, plugin caches, workspace root rules, or human decision records.
+- Follow the [pull request workflow](docs/maintenance.md#pull-request-workflow)
+  for collection changes, including current-head CI, squash merge and branch cleanup.
 - Use subagents only when the user explicitly requests delegation.

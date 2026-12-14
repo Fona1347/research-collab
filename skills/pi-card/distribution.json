@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "version": "3.1.0",
+  "files": [
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md",
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/readability-spec.md",
+    "references/verification-playbook.md",
+    "scripts/fetch_group_works.py",
+    "scripts/lint_dossier.py",
+    "templates/dossier.md",
+    "templates/matrix.md",
+    "templates/overview.md",
+    "templates/works.csv"
+  ]
+}

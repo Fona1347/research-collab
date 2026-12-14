@@ -12,5 +12,6 @@ and host-specific runtime settings out of public commits. Do not update installe
 copies first, add automatic dependency installation, or trigger research while
 testing maintenance changes.
 
-Collection changes are reviewed by pull request. A Skill's version, the collection
+Follow the [pull request workflow](docs/maintenance.md#pull-request-workflow)
+for collection changes. A Skill's version, the collection
 release and its evidence schema are separate concepts.
