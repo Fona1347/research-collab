@@ -11,6 +11,44 @@ required files and Markdown links; it is not a claim of scientific correctness.
 scripts/validate.py runs existing component suites and reports every step and log.
 Use --component to rerun only an affected group. It never downloads dependencies.
 
+## Versioning and releases
+
+The latest `## vX.Y.Z - YYYY-MM-DD` heading in the root changelog identifies
+the collection release. Keep daily changes under Unreleased. Each Skill has
+its own version. Evidence and figure schemas follow their own contracts.
+
+1. Find the Skill's `source` and `changelog` in [versions.json](../versions.json).
+   For a functional change, bump that source and record the change in the log.
+   Match runtime and package declarations. For a documentation-only Skill
+   without a native version, use the newest version heading in
+   `docs/components/<name>/CHANGELOG.md`. Use newest first except for the
+   existing oldest-first pi-card log. A title such as V2.5 represents 2.5.0.
+2. Use X.Y.Z with an optional prerelease suffix. Bump the patch for compatible
+   fixes, the minor for compatible features and the major for breaking changes.
+   Explain migration steps for discontinued entry points, including 0.x changes.
+   Keep compatibility notes and schema changes explicit.
+3. Run `python scripts/versions.py --write` and inspect the index and table.
+   Only the version column is generated in [compatibility.md](compatibility.md).
+   Add a row and a component log for a new Skill. Run `python scripts/versions.py`
+   for a read-only check. The collection CI also runs this check and drift tests.
+4. Cut a collection release when ready. Compatible fixes use a patch, new
+   Skills or capabilities use a minor, and breaking collection-wide changes
+   use a major. Move pending items under the new root heading, add
+   `docs/releases/vX.Y.Z.md`, update both README release links, regenerate,
+   and follow the [PR workflow](#pull-request-workflow).
+5. From a clean merged main, run `python scripts/release.py .local/release-X.Y.Z`.
+   Check the full and individual archives, install into an empty staging location,
+   then tag that exact commit as `vX.Y.Z` and publish the verified assets with
+   the release notes. Download to a fresh directory and run
+   `python scripts/release.py --verify .local/download-X.Y.Z` at that commit.
+   The builder never creates tags or uploads files. Never reuse an existing tag.
+
+An ordinary main build can include unreleased changes. Compare its commit and
+tree hashes with the tagged snapshot before treating it as a release. The
+version index records component versions, paths and managed tree hashes.
+The ZIP manifest adds the actual commit. Local receipts and the legacy ZIP
+reader remain compatible. No component tag is required.
+
 ## Build
 
 package supports repeated --skill or all components by default. --output must name

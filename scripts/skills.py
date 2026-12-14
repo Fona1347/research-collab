@@ -170,8 +170,18 @@ def revision(root: Path = ROOT, names: list[str] | None = None) -> str:
 
 
 def archive_manifest(names: list[str], root: Path = ROOT) -> dict:
-    return {"format": 1, "collection": "research-collab", "revision": revision(root, names),
-            "skills": {n: validate_skill(n, root) for n in names}}
+    manifest = {"format": 1, "collection": "research-collab", "revision": revision(root, names),
+                "skills": {n: validate_skill(n, root) for n in names}}
+    index = root / "versions.json"
+    if index.is_file():
+        catalog = load_json(index)
+        manifest["collection_version"] = catalog["version"]
+        for name, record in manifest["skills"].items():
+            item = catalog["skills"][name]
+            if record["tree_sha256"] != item["tree_sha256"]:
+                raise GuardError(f"{name}: stale versions.json, run scripts/versions.py --write")
+            record["version"] = item["version"]
+    return manifest
 
 
 def check_archive(path: Path) -> dict:

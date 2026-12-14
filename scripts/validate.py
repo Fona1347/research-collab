@@ -43,6 +43,8 @@ def main():
             env["ROM_TEST_ROOT"] = str(output / "synthetic workspace" / "mapper-work")
     pwsh = "pwsh"
     steps = [
+        ("collection", "versions", [sys.executable, str(ROOT / "scripts/versions.py")]),
+        ("collection", "version-tests", [sys.executable, "-m", "unittest", "discover", "-s", str(tests), "-p", "test_versions.py", "-v"]),
         ("collection", "packages", [sys.executable, str(ROOT / "scripts/skills.py"), "validate"]),
         ("collection", "distribution", [sys.executable, "-m", "unittest", "discover", "-s", str(tests), "-p", "test_distribution.py", "-v"]),
         ("reading", "canonical", [sys.executable, "-m", "unittest", "discover", "-s", str(ROOT / "skills/paper-deep-reading/scripts"), "-p", "test_*.py", "-v"]),
