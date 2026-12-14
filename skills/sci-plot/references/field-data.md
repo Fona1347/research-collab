@@ -64,27 +64,11 @@ adapter. Do not fill geometry holes or reshape a finite-element mesh into a
 rectangle. Native MPH loading, exports from live models and solving are outside
 this exported-data helper.
 
-## COMSOL polarization example
+## Project-specific exports
 
-The `--comsol` demo expects an already exported x-z rectangle. The sample
-convention uses metre coordinates `x_m` and `z_m`, dimensionless time `tau`,
-and two components `P1`, `P2` **already normalized by P0**. These names are
-specific to this example. Confirm the export convention before using them.
-For raw polarization or different units, use the general adapter above and
-supply the correct labels.
-
-```python
-from sci_plot.fields import load_comsol_polarization, plot_field
-
-field = load_comsol_polarization(source, time_index=0)
-mesh, settings = plot_field(ax, field, components=("u", "v"), color="direction")
-ax.set_ylabel("z (nm)")
-```
-
-The demo selects the last frame. The Python helper requires an explicit index.
-It accepts time vectors or time-by-node values constant across each row,
-converts coordinates to nm, rounds them to ten decimal places and merges only
-identical duplicate samples. It maps P1 to the horizontal component and P2
-to the vertical component. Direction is atan2(P2, P1) divided by pi, masked
-at zero magnitude. Magnitude is hypot(P1, P2). No interpolation or solver
-access is required.
+Keep field mappings in the project script. Check the export metadata for the
+coordinate plane, component order, frame and units. Pass the matching NPZ
+keys to `load_npz_field` and set the axis labels to match that plane.
+`coordinate_scale` multiplies both spatial axes. Unit labels do not convert
+component values. Record any normalization and its reference value in
+`metadata` and carry it into the figure provenance. No solver access is required.

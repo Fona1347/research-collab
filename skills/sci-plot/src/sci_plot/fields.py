@@ -119,20 +119,6 @@ def load_npz_field(path, *, x, y, fields, time_key=None, time_index=None, time_a
                             units=units, duplicate=duplicate, metadata=info)
 
 
-def load_comsol_polarization(path, *, time_index):
-    """Read a rectangular x-z export with P1 and P2 already divided by P0.
-
-    This is one explicit export convention. No solver or normalization is run.
-    """
-    return load_npz_field(
-        path, x="x_m", y="z_m", fields={"u": "P1", "v": "P2"},
-        time_key="tau", time_index=time_index, time_axis=0,
-        coordinate_scale=1e9, coordinate_decimals=10, duplicate="identical",
-        units={"x": "nm", "y": "nm", "u": "P/P0", "v": "P/P0"},
-        metadata={"plane": "xz", "normalization": "P/P0 supplied by input"},
-    )
-
-
 def load_table_field(path, *, x, y, fields, reader=None, units=None, duplicate="error"):
     from .data import load_table
     path = Path(path).resolve()
