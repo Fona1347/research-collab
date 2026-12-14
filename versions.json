@@ -1,0 +1,85 @@
+{
+  "collection": "research-collab",
+  "format": 1,
+  "skills": {
+    "human-brief": {
+      "changelog": "docs/components/human-brief/CHANGELOG.md",
+      "source": "docs/components/human-brief/CHANGELOG.md",
+      "tree_sha256": "f16f390af1e309f3b6b4562bbe574c17b5bf53fb88c48cac3d0b4127c3e77d20",
+      "version": "1.0.0"
+    },
+    "insight": {
+      "changelog": "docs/components/insight/CHANGELOG.md",
+      "source": "skills/insight/SKILL.md",
+      "tree_sha256": "ceae6f5f0a7b6013c56539c9d5b33f61b0031ea1c5313fd24876f891d1c138c5",
+      "version": "2.5.0"
+    },
+    "literature-fulltext-acquisition": {
+      "changelog": "docs/components/literature-fulltext-acquisition/CHANGELOG.md",
+      "source": "docs/components/literature-fulltext-acquisition/CHANGELOG.md",
+      "tree_sha256": "c14df0ed3cbace14193a190dd21c609957a7330d07309fff74db29c070ae2a70",
+      "version": "0.1.0"
+    },
+    "md-citation": {
+      "changelog": "docs/components/md-citation/CHANGELOG.md",
+      "source": "docs/components/md-citation/CHANGELOG.md",
+      "tree_sha256": "ce9c95048c3b6b12e4587107538bd45855b3968b25dc8c043e13c0355973147f",
+      "version": "2.0.0"
+    },
+    "paper-deep-reading": {
+      "changelog": "docs/components/paper-deep-reading/CHANGELOG.md",
+      "source": "docs/components/paper-deep-reading/CHANGELOG.md",
+      "tree_sha256": "c521d70a9636fd66d86d7dca1b952b1b7db4ee45b6b0619027046cad42651045",
+      "version": "1.0.0"
+    },
+    "paper-presentation": {
+      "changelog": "docs/components/paper-presentation/CHANGELOG.md",
+      "source": "docs/components/paper-presentation/CHANGELOG.md",
+      "tree_sha256": "95cc179756fc1d5eb6df2348461f48a91b0149a48a6e88afd29f659db3a3a44b",
+      "version": "1.0.0"
+    },
+    "pi-card": {
+      "changelog": "skills/pi-card/CHANGELOG.md",
+      "source": "skills/pi-card/distribution.json",
+      "tree_sha256": "eff193718dc45005757dfe150cd3accbcfd5b6c56a207b2dcfde16d94f8a71e8",
+      "version": "3.1.0"
+    },
+    "research-lookup-enhanced": {
+      "changelog": "docs/components/research-lookup-enhanced/CHANGELOG.md",
+      "source": "docs/components/research-lookup-enhanced/pyproject.toml",
+      "tree_sha256": "cc297172d17ed2e133fea2e0af7b4a9d798ff2aa12709ae1196b0a0f416bd73b",
+      "version": "0.3.0"
+    },
+    "research-opportunity-mapper": {
+      "changelog": "docs/components/research-opportunity-mapper/CHANGELOG.md",
+      "source": "skills/research-opportunity-mapper/scripts/rom_contract.py",
+      "tree_sha256": "a774360cff6e53a4846a738027b3c84d363dcd362eb866f5462a6d9794743fe3",
+      "version": "2.2.0"
+    },
+    "research-opportunity-mapper-quick": {
+      "changelog": "docs/components/research-opportunity-mapper-quick/CHANGELOG.md",
+      "source": "docs/components/research-opportunity-mapper-quick/CHANGELOG.md",
+      "tree_sha256": "6ab6b6f02106111411d61043b2d8973c7fc130083b5072107dd078e1969c7116",
+      "version": "1.0.0"
+    },
+    "sci-plot": {
+      "changelog": "skills/sci-plot/CHANGELOG.md",
+      "source": "skills/sci-plot/pyproject.toml",
+      "tree_sha256": "0cac009bd38a05b45434f06c0ad4c315d235dd2c839f376b83d8396aff9af969",
+      "version": "0.3.2"
+    },
+    "sciverse-research": {
+      "changelog": "docs/components/sciverse-research/CHANGELOG.md",
+      "source": "docs/components/sciverse-research/VERSION",
+      "tree_sha256": "1fadcd816e0c27b5512e14a9348adf6e71fc78e92de379749ead69201ac74d3e",
+      "version": "0.1.1"
+    },
+    "zotero-literature-note": {
+      "changelog": "docs/components/zotero-literature-note/CHANGELOG.md",
+      "source": "docs/components/zotero-literature-note/VERSION",
+      "tree_sha256": "3604e10d93de06d5974924b07e8a5c5f29c59d03b4aea0135f49d248141d0d5e",
+      "version": "0.3.0-beta"
+    }
+  },
+  "version": "2.1.0"
+}

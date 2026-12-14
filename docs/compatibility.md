@@ -4,25 +4,26 @@ This index describes the maintained collection. Pin a release tag or a reviewed 
 commit for a reproducible snapshot; component versions and evidence schemas are independent.
 Installing a Skill does not install its dependencies or grant data/service access.
 
-| Skill | Version / contract baseline | Needed for the task | Offline coverage |
-|---|---|---|---|
-| paper-deep-reading | Paper Collab V1.2.1 lineage; evidence v1.1; semantic-footnote-v1 | Readable text or an authorized PDF route; discovery/full text for external validation | Canonical integrity, preflight, citations, Mapper API integration |
-| paper-presentation | Paper Collab lineage; v1.1 + legacy v1.0.x input | Completed reading package; separate presentation tool for PPTX | Gates, gaps, stale/dangling traces, legacy manual-review routing |
-| research-lookup-enhanced | 0.3.0 lineage; existing evidence records | Provider credentials as documented; pypdf for local PDF; optional parser/HTML libraries | Mock providers, input/cache binding, DNS/redirect/robots boundaries, offline smoke |
-| sciverse-research | 0.1.1; existing evidence-record schema | Authorized Sciverse MCP/API and local token for live work | Routing cases and contract/reference checks |
-| research-opportunity-mapper | 2.2.0; schema 2.0 | Explicit Mapper invocation; authorized evidence companions as needed | Landscape/focus/audit, IDs/gates/reader projection, old formats, canonical handoff |
-| research-opportunity-mapper-quick | Independent Quick; schema 1.2 | Explicit Quick invocation; authorized evidence routes | Coherent/explicit date, no overwrite, incomplete-template rejection |
-| sci-plot | 0.3.2, figure schema 1 | Python 3.11+ and declared plotting dependencies, optional pubfig and local EasyPlot helper | Actual plots/exports, panel styles, precedence, input/output guards |
-| zotero-literature-note | 0.3.0-beta | Selected Zotero item/connector; authorized parser as needed | Release payload, references, policy/templates (PowerShell 7) |
-| literature-fulltext-acquisition | Experimental adapter; existing upstream lock | Windows + PowerShell 7, configured tools and entitlement | Fake-executable guards; configured runtime help only, no live retrieval |
-| insight | V2.5 | Primarily targets experimental, computational, and quantitative empirical research; humanities, law, pure math, and qualitative tasks include paradigm exemptions and favor lightweight editing / dual-genre delivery. Loads `references/english-prose.md` on demand for English or Chinese-to-English deliverables (zero overhead for Chinese tasks). Complete independent review requires subagents with fresh histories; decision prompts use bundled `references/decision-interaction.md`. | Package inventory and internal links |
-| md-citation | 2.0.0 | Pure Python 3.10+ stdlib (zero external packages); optional `--online` Crossref REST lookup for missing fields; GFM footnotes (`[^1]`) render jump-and-return in Antigravity/Typora/Obsidian/GitHub/LobeChat with `--id-prefix auto` / `--preset chat-gfm` for shared-DOM chat isolation across Schemes A–D, while Schemes B–F support hosts without GFM footnote rendering; persists user defaults in skill `config/local.json` or project `.md-citation.json` | Multi-style formatting (7 styles), clickable link emission/integrity, persistent config precedence, Schemes A–F round-trip, shared-DOM `--id-prefix` isolation/stripping, anti-hallucination QA |
-| human-brief | Collection revision | Markdown capable client, no runtime dependencies | Package integrity and links |
-| pi-card | 3.1.0 | Python standard library, OpenAlex and Crossref for live verification, optional authorized Zotero access | Synthetic fixtures for identity matching, DOI checks and both directory layouts |
+| Skill | Version / changelog | Contract or scope | Needed for the task | Offline coverage |
+|---|---|---|---|---|
+| paper-deep-reading | [1.0.0](../docs/components/paper-deep-reading/CHANGELOG.md) | Paper Collab V1.2.1 lineage, evidence v1.1, semantic-footnote-v1 | Readable text or an authorized PDF route; discovery/full text for external validation | Canonical integrity, preflight, citations, Mapper API integration |
+| paper-presentation | [1.0.0](../docs/components/paper-presentation/CHANGELOG.md) | Paper Collab v1.1 and legacy v1.0.x input | Completed reading package; separate presentation tool for PPTX | Gates, gaps, stale/dangling traces, legacy manual-review routing |
+| research-lookup-enhanced | [0.3.0](../docs/components/research-lookup-enhanced/CHANGELOG.md) | Existing evidence records | Provider credentials as documented; pypdf for local PDF; optional parser/HTML libraries | Mock providers, input/cache binding, DNS/redirect/robots boundaries, offline smoke |
+| sciverse-research | [0.1.1](../docs/components/sciverse-research/CHANGELOG.md) | Existing evidence-record schema | Authorized Sciverse MCP/API and local token for live work | Routing cases and contract/reference checks |
+| research-opportunity-mapper | [2.2.0](../docs/components/research-opportunity-mapper/CHANGELOG.md) | Schema 2.0 | Explicit Mapper invocation; authorized evidence companions as needed | Landscape/focus/audit, IDs/gates/reader projection, old formats, canonical handoff |
+| research-opportunity-mapper-quick | [1.0.0](../docs/components/research-opportunity-mapper-quick/CHANGELOG.md) | Schema 1.2 | Explicit Quick invocation; authorized evidence routes | Coherent/explicit date, no overwrite, incomplete-template rejection |
+| sci-plot | [0.3.2](../skills/sci-plot/CHANGELOG.md) | Figure schema 1 | Python 3.11+ and declared plotting dependencies, optional pubfig and local EasyPlot helper | Actual plots/exports, panel styles, precedence, input/output guards |
+| zotero-literature-note | [0.3.0-beta](../docs/components/zotero-literature-note/CHANGELOG.md) | Beta | Selected Zotero item/connector; authorized parser as needed | Release payload, references, policy/templates (PowerShell 7) |
+| literature-fulltext-acquisition | [0.1.0](../docs/components/literature-fulltext-acquisition/CHANGELOG.md) | Experimental adapter, upstream lock | Windows + PowerShell 7, configured tools and entitlement | Fake-executable guards; configured runtime help only, no live retrieval |
+| insight | [2.5.0](../docs/components/insight/CHANGELOG.md) | Writing and review workflow | Primarily targets experimental, computational, and quantitative empirical research; humanities, law, pure math, and qualitative tasks include paradigm exemptions and favor lightweight editing / dual-genre delivery. Loads `references/english-prose.md` on demand for English or Chinese-to-English deliverables (zero overhead for Chinese tasks). Complete independent review requires subagents with fresh histories; decision prompts use bundled `references/decision-interaction.md`. | Package inventory and internal links |
+| md-citation | [2.0.0](../docs/components/md-citation/CHANGELOG.md) | Markdown citation workflow | Pure Python 3.10+ stdlib (zero external packages); optional `--online` Crossref REST lookup for missing fields; GFM footnotes (`[^1]`) render jump-and-return in Antigravity/Typora/Obsidian/GitHub/LobeChat with `--id-prefix auto` / `--preset chat-gfm` for shared-DOM chat isolation across Schemes A–D, while Schemes B–F support hosts without GFM footnote rendering; persists user defaults in skill `config/local.json` or project `.md-citation.json` | Multi-style formatting (7 styles), clickable link emission/integrity, persistent config precedence, Schemes A–F round-trip, shared-DOM `--id-prefix` isolation/stripping, anti-hallucination QA |
+| human-brief | [1.0.0](../docs/components/human-brief/CHANGELOG.md) | Briefing instructions | Markdown capable client, no runtime dependencies | Package integrity and links |
+| pi-card | [3.1.0](../skills/pi-card/CHANGELOG.md) | Bilingual dossier workflow | Python standard library, OpenAlex and Crossref for live verification, optional authorized Zotero access | Synthetic fixtures for identity matching, DOI checks and both directory layouts |
 
-Historical version labels describe lineage, not new releases. Without an independent
-semantic version, use the collection commit. Sci-Plot's patch records executable
-behavior changes; no evidence schema changed.
+Version links lead to the component histories. The [generated index](../versions.json)
+records the authoritative source and content hash for each Skill. The first
+independent 1.0.0 baselines do not change input formats or runtime behavior.
+An experimental or beta status still applies where indicated.
 
 Python 3.11+ is the collection CLI floor. CI declares Ubuntu/Python 3.11 and
 Windows/Python 3.14; inspect the Actions result for a commit before claiming those

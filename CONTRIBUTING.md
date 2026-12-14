@@ -12,6 +12,7 @@ and host-specific runtime settings out of public commits. Do not update installe
 copies first, add automatic dependency installation, or trigger research while
 testing maintenance changes.
 
-Follow the [pull request workflow](docs/maintenance.md#pull-request-workflow)
+Update the [version index and component log](docs/maintenance.md#versioning-and-releases)
+when a Skill changes. Follow the [pull request workflow](docs/maintenance.md#pull-request-workflow)
 for collection changes. A Skill's version, the collection
 release and its evidence schema are separate concepts.

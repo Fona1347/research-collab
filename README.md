@@ -169,6 +169,6 @@ New sources use each Skill's explicit `distribution.json` inventory; review adde
 
 ## Status and license
 
-The first Research Collab collection release is **[v2.0.0](https://github.com/Fona1347/research-collab/releases/tag/v2.0.0)**, following the Paper Collab V1.2.1 lineage. Skill and evidence-schema versions remain independent. Full-text acquisition remains experimental. Offline checks do not establish live-service or real-download success.
+Download **[v2.1.0](https://github.com/Fona1347/research-collab/releases/tag/v2.1.0)** or browse the [release notes](docs/releases/v2.1.0.md) and [component versions](versions.json). Skill and evidence-schema versions remain independent. Full-text acquisition remains experimental. Offline checks do not establish live-service or real-download success.
 
 [MIT](LICENSE), with component copyright notices and [third-party attribution](docs/sources.md) retained. Papers, real research reports, personal profiles, credentials and external runtimes are outside public distributions.
