@@ -122,13 +122,13 @@ Resolve report and working-artifact failures before delivery. Validation is a co
 
 ## Skill Orchestration
 
-Use [orchestration.md](references/orchestration.md) when companion skills are available. In short:
+Use [orchestration.md](references/orchestration.md) for the following checks. Run them directly when companion tools are absent.
 
 - `academic-research-suite-legacy`: intake, question architecture, phase gates, and devil's-advocate checkpoints.
-- `scientific-brainstorming`: controlled divergence and mechanism recombination.
+- Pair each bottleneck with competing mechanisms and a conventional alternative. State what would distinguish them.
 - `sciverse-research`: corpus-aware discovery, structured metadata retrieval, content expansion, and provenance.
-- `literature-review`: search protocol, inclusion logic, thematic synthesis, and coverage accounting.
-- `scientific-critical-thinking`: causal audit, confounds, baseline selection, and red-team evaluation.
+- Record search terms, eligibility criteria, exclusions and gaps for each branch.
+- Challenge each finalist with a confounder, a matched baseline and a result that would reverse the decision.
 
 Skills provide roles, not authority. Retrieved evidence may falsify a brainstormed route; brainstorming never supplies citations.
 

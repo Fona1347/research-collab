@@ -16,6 +16,8 @@ Assign each companion workflow a narrow epistemic role. Route requests whose pri
 
 ## Routing principle
 
+Treat planning, screening, critique and design as methods the current analyst can apply directly. Use a companion only when available and useful. If a dedicated workflow is absent, keep the checks below and document any work that could not be performed.
+
 First identify the requested primary deliverable:
 
 - an explicitly requested Mapper task, continuation of an identified Mapper run, or a necessary formal route decision with alternatives, feasibility gates, and a roadmap -> keep the mapper as lead;
@@ -34,7 +36,7 @@ When routing, record:
 
 ### Systematic review
 
-Route to `literature-review` when the user primarily requests an exhaustive or protocol-governed review, PRISMA-style screening, a systematic evidence synthesis, or a meta-analysis-ready corpus.
+For a systematic review, define the eligibility criteria, outcomes and search cutoff before screening. Use `research-lookup-enhanced` for retrieval when available. Log queries by database, deduplicate records and link multiple reports of one study. Record screening counts, full-text exclusion reasons, inaccessible sources and risk of bias by outcome. Disclose deviations, gaps and any missing independent screening. A ranked shortlist alone cannot establish comprehensive coverage.
 
 Keep `research-opportunity-mapper` as lead only when search is in service of choosing or auditing a research route. In that case, use a scoping or claim-targeted search and do not claim systematic-review exhaustiveness.
 
@@ -48,24 +50,26 @@ Use deep reading as a companion inside `evidence-audit` when a decision-critical
 
 ### Experimental design
 
-Route to `experimental-design` when the route and primary hypothesis have already been selected and the user needs a detailed study design: treatment structure, controls, randomization, blocking, replication units, measurement schedule, or analysis-ready layout.
+For an already selected hypothesis, start with the effect of interest, primary outcome, comparator and smallest meaningful difference. Identify the unit that receives a treatment independently. Separate batches, devices and repeated measurements. For example, repeated sweeps on a single device do not increase the device count.
 
-The mapper should specify the causal question, competing hypotheses, decision threshold, capability boundary, and cheapest decisive test. The experimental-design workflow should turn that skeleton into an executable design. Return the design, assumptions, estimand, failure modes, and decision rule to the parent `focus` run.
+Specify negative and reference controls and the strongest rival explanation. Block on plausible nuisance factors such as batch or day, then randomize within blocks when feasible. Record the seed, allocation and run order. For integer allocation weights, reject fractional or nonpositive entries before assigning units. Verify every intended group and report realized counts. If randomization is infeasible, describe the resulting confounding.
+
+Set exclusions, missing-data handling, analysis level and stopping criteria before collection. Return the measurement schedule, assumptions, estimand, failure modes and decision rule to a parent `focus` run when one exists.
 
 ### Statistical power and sample size
 
 Route to `statistical-power` only after the primary endpoint, effect definition, variance model, design, unit of analysis, error rates or decision criterion, and attrition/failure assumptions are explicit.
 
-If those inputs are missing, do not invent them to produce a number. Return to `experimental-design` or the mapper's focus phase to define them. Power output should include assumptions and sensitivity, then return to the route protocol as a dependency rather than as proof of feasibility.
+If those inputs are missing, do not invent them to produce a number. Return to the design steps above or the mapper's focus phase to define them. Power output should include assumptions and sensitivity, then return to the route protocol as a dependency rather than as proof of feasibility.
 
 ### Boundary examples
 
 | User request | Lead | Mapper relationship |
 |---|---|---|
-| “Systematically review all controlled studies of X” | `literature-review` | Optional downstream opportunity mapping after corpus completion. |
+| “Systematically review all controlled studies of X” | Protocol-based screening and synthesis | Optional downstream opportunity mapping after corpus completion. |
 | “Explain Fig. 3 and the mechanism in this paper” | `paper-deep-reading` | Optional evidence record for a claim audit. |
 | “Which of five physical mechanisms should our lab pursue?” | `research-opportunity-mapper` | Landscape or focus lead; retrieve evidence as needed. |
-| “Design the randomized experiment for the selected route” | `experimental-design` | Child/specialist handoff from focus. |
+| “Design the randomized experiment for the selected route” | Study design | Use the design steps above, with a handoff from focus when applicable. |
 | “How many devices or batches do we need?” | `statistical-power` | Only after design and variance/effect assumptions exist. |
 | “Check the evidence for these three paper claims” | Retrieval plus source reading | Standalone verification; no Mapper run required. |
 | “Audit these decision-critical claims in the named Mapper route before continuing it” | `research-opportunity-mapper` | `evidence-audit`, with deep reading as needed. |
@@ -91,11 +95,11 @@ The discovery lens changes search entry, not skill authority:
 
 Use for decision framing, question architecture, hypotheses, work packages, and phase gates. Treat generated citations or scientific assertions as unverified until retrieved and checked.
 
-### `scientific-brainstorming`
+### Generate competing hypotheses
 
-Use only after the decision, budget, and capability boundary are explicit. Vary bottleneck, state variable, control axis, readout, timescale, integration level, and baseline. It may generate candidates and competing hypotheses; it cannot establish novelty, evidence confidence, or capability.
+Hold the bottleneck and constraints fixed while varying mechanism, readout and timescale. Then try a different bottleneck for the same mechanism. Include a simpler conventional baseline. For each viable pair record a prediction, a competing explanation and an observation that would change the ranking. Treat each idea as a hypothesis until checked.
 
-### `literature-review`
+### Screen the evidence
 
 Use scoping mode for broad mapper discovery and systematic mode only when the protocol is truly required. Preserve query logs, inclusion logic, coverage, and limitations.
 
@@ -103,7 +107,7 @@ Use scoping mode for broad mapper discovery and systematic mode only when the pr
 
 Use corpus-aware retrieval for discovery, metadata, and claim-level passages. Expand decision-critical claims to sufficient context; retain DOI or stable link, source identifiers, retrievable location, search date, and verification status. Add authoritative primary databases or publisher records where corpus coverage is weak.
 
-### `scientific-critical-thinking`
+### Challenge the preferred account
 
 Use to challenge causality, alternative mechanisms, benchmark fairness, proxy-to-system inference, and hidden cost. Require objections to map to a discriminating search, experiment, or disposition.
 
@@ -111,9 +115,9 @@ Use to challenge causality, alternative mechanisms, benchmark fairness, proxy-to
 
 Use for source-grounded interpretation of a decisive paper. Return precise claim/evidence units; do not ask it to rank the whole field from one source.
 
-### `experimental-design`
+### Plan the discriminating experiment
 
-Use after a focus route has a stable causal question. Preserve experimental unit, controls, randomization/blocking, measurement, and decision threshold.
+Follow [Experimental design](#experimental-design) for a selected route. Include the lowest-cost comparison that would separate the leading mechanisms. State in advance which outcomes support, weaken or leave the claim unresolved.
 
 ### `statistical-power`
 

@@ -26,7 +26,7 @@ copy-ready prompts in [QUICKSTART.md](QUICKSTART.md).
 
 | Property | Current value |
 |---|---|
-| Project version | `0.3.0` |
+| Project version | `0.3.1` |
 | Runtime | Python `>=3.11` |
 | Editable Skill source | `skills/research-lookup-enhanced/` |
 | Published workspace artifact | `<workspace>/.agents/skills/research-lookup-enhanced/` |

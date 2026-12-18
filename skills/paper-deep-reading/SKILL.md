@@ -21,7 +21,7 @@ Read the bundled references as follows:
 
 Keep these boundaries:
 
-- Analyze one main paper. Route topic-level systematic reviews to `literature-review`.
+- Analyze one main paper. For a topic-level review, define eligibility and screening first. Use `research-lookup-enhanced` when available to build the corpus and record gaps.
 - Do not write, import, tag, delete, or upload to Zotero without separate permission.
 - Never rename, move, or modify a source Zotero attachment. Copy an explicitly selected main PDF only under the narrow `main_pdf_staging` permission.
 - Do not use paid, login-only, private, confidential, or non-public resources without separate permission.
@@ -247,8 +247,10 @@ Use the narrowest available capability and its own Skill instructions:
 | Provenance-preserving evidence chunks | `sciverse-research` |
 | Citation metadata checks and formatting | Available scholarly lookup tools (such as `research-lookup-enhanced`) for verified metadata; available bibliography tooling for formatting |
 | Local Zotero item metadata, indexed text, and attachments | `zotero:Zotero`, read-only and only when authorized/relevant |
-| Scientific evidence critique | `scientific-critical-thinking` |
-| Topic-level synthesis | `literature-review` |
+| Scientific evidence critique | Apply the claim checks below to the inspected source |
+| Topic-level synthesis | Search and screen multiple studies separately, retaining eligibility rules, exclusions and uncertainty |
+
+For each conclusion that changes the interpretation, locate the measurement and its control. Check the independent sample count, uncertainty and possible selection effects. Compare the authors' interpretation with the strongest alternative explanation, including measurement artifacts. State what observation would distinguish them. If the source lacks that comparison, narrow the conclusion and identify the unresolved question. Record these checks in existing claim records without an extra report.
 
 Preserve database/query provenance and stable source identity for search results. Store the staged main PDF and downloaded or authorized copied auxiliary files only in the run directory. Record Zotero item and attachment keys rather than source paths. Never expose source Zotero paths in reader-facing output.
 

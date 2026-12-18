@@ -371,9 +371,9 @@ python scripts/validate_run.py "<research-workspace>\runs\目标run" --strict
 
 ## 什么时候路由给其他工作流
 
-- 用户主要要系统综述、PRISMA 或穷尽式筛选：路由 `literature-review`；
+- 系统综述先定纳排标准，按库保留检索式、去重和筛选数量、全文排除理由与偏倚判断。可用 `research-lookup-enhanced` 辅助检索。
 - 用户主要要精读一篇或少数论文的图、表、方法与公式：路由 `paper-deep-reading`；
-- 路线已选定，需要随机化、分组、阻断、对照和测量计划：路由 `experimental-design`；
+- 路线已选定时，先明确独立实验单位、关键对照和判别阈值，再按批次分区组、随机安排测量顺序，记录失败器件与停止条件。
 - endpoint、效应、方差、层级和设计已经稳定，需要样本量/功效：路由 `statistical-power`。
 
 这些工作流的结果可以回到父 `focus` 或 `evidence-audit`，但必须保留来源、假设和 handoff，不用一段不可追溯的总结替代。详见 [orchestration.md](orchestration.md)。

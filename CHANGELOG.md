@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Research planning, reading, retrieval and figure guidance now cover competing explanations, screening and independent experimental units even when external method skills are absent. Existing Mapper manifests and plotting formats remain valid.
+
 ## v2.1.0 - 2026-12-14
 
 - Publish [13 independently versioned Skills](docs/compatibility.md) with a generated [version index](versions.json), component histories and offline consistency checks. See the [release notes](docs/releases/v2.1.0.md).
