@@ -6,7 +6,7 @@ Installing a Skill does not install its dependencies or grant data/service acces
 
 | Skill | Version / changelog | Contract or scope | Needed for the task | Offline coverage |
 |---|---|---|---|---|
-| paper-deep-reading | [1.0.1](../docs/components/paper-deep-reading/CHANGELOG.md) | Paper Collab V1.2.1 lineage, evidence v1.1, semantic-footnote-v1 | Readable text or an authorized PDF route; discovery/full text for external validation | Canonical integrity, preflight, citations, Mapper API integration |
+| paper-deep-reading | [1.1.0](../docs/components/paper-deep-reading/CHANGELOG.md) | Paper Collab V1.2.1 lineage, evidence v1.1, semantic-footnote-v1 | Readable text or an authorized PDF route; discovery/full text for external validation | Canonical integrity, preflight, citations, Mapper API integration |
 | paper-presentation | [1.0.0](../docs/components/paper-presentation/CHANGELOG.md) | Paper Collab v1.1 and legacy v1.0.x input | Completed reading package; separate presentation tool for PPTX | Gates, gaps, stale/dangling traces, legacy manual-review routing |
 | research-lookup-enhanced | [0.3.1](../docs/components/research-lookup-enhanced/CHANGELOG.md) | Existing evidence records | Provider credentials as documented; pypdf for local PDF; optional parser/HTML libraries | Mock providers, input/cache binding, DNS/redirect/robots boundaries, offline smoke |
 | sciverse-research | [0.1.1](../docs/components/sciverse-research/CHANGELOG.md) | Existing evidence-record schema | Authorized Sciverse MCP/API and local token for live work | Routing cases and contract/reference checks |

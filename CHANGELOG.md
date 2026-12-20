@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Paper Deep Reading 1.1.0 adds focused skim, deep and audit modes with optional evidence handoffs. Formal reports retain the six original checks.
+
 - Mapper 2.3.0 brings Quick, Standard and Deep decisions under one entry.
   The Quick 2.0.0 alias is explicit-only. Request legacy reproduction to
   generate the original Quick 1.2 artifact set. Existing runs stay readable.

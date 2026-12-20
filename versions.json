@@ -29,8 +29,8 @@
     "paper-deep-reading": {
       "changelog": "docs/components/paper-deep-reading/CHANGELOG.md",
       "source": "docs/components/paper-deep-reading/CHANGELOG.md",
-      "tree_sha256": "412d36dac90eae7335eaeee7ea48ea8d6688012beae0db70f7a87b440849fdf7",
-      "version": "1.0.1"
+      "tree_sha256": "403b5506366e802bb528a57e2aa66a9fe3ea8209cf64700733d93ac45886d144",
+      "version": "1.1.0"
     },
     "paper-presentation": {
       "changelog": "docs/components/paper-presentation/CHANGELOG.md",
