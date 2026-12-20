@@ -68,8 +68,8 @@ Codex 从项目的 `.agents/skills` 加载技能。CLI/IDE 可用 `$技能名` �
 | 把调研或审查结果整理成决策简报 | [human-brief](skills/human-brief/SKILL.md) | 核心判断、证据边界、可选行动和一句话简报 |
 | 追踪课题组或比较多个团队的研究方向 | [pi-card](skills/pi-card/README.md) | 课题组简报、DOI 台账、跨组矩阵和全局综述 |
 | 从 Zotero 条目制作 Markdown 阅读笔记 | [zotero-literature-note](skills/zotero-literature-note/SKILL.md) | 可追溯的笔记与图片 |
-| 比较研究方向、论证已选接口或审计现有方案 | [research-opportunity-mapper](skills/research-opportunity-mapper/SKILL.md) | 路线判断、验证计划与决策记录 |
-| 快速探索研究机会 | [research-opportunity-mapper-quick](skills/research-opportunity-mapper-quick/SKILL.md) | 轻量机会地图 |
+| 比较研究方向、论证已选接口或审计现有方案 | [research-opportunity-mapper](skills/research-opportunity-mapper/SKILL.md) | Quick 初筛、Standard 正式选题、Deep 深度审查 |
+| 沿用旧 Quick 名称或核查历史记录 | [research-opportunity-mapper-quick](skills/research-opportunity-mapper-quick/SKILL.md) | 显式兼容入口，保留 1.2 校验器 |
 | 从数值数据生成科研图 | [sci-plot](skills/sci-plot/SKILL.md) | SVG/PDF/PNG/TIFF 与导出检查 |
 | 把已完成的阅读材料转为汇报 | [paper-presentation](skills/paper-presentation/SKILL.md) | 汇报结构、讲稿与素材计划 |
 | 编排已授权的全文获取 | [literature-fulltext-acquisition](skills/literature-fulltext-acquisition/SKILL.md) | 获取记录与明确的失败状态；**实验项** |

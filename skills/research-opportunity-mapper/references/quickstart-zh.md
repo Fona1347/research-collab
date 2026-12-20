@@ -2,6 +2,16 @@
 
 这个 Skill 将宽泛领域、已选方向、关键证据或既有 run，转化为可验证、可执行、可追溯的科研决策。它不是“热门方向生成器”，也不把检索未命中当成首创证明。
 
+## 先选深度
+
+- `$research-opportunity-mapper Quick 这个想法值得做一个两周的小实验吗？` 默认只在对话中交付一页判断。允许零候选，说明检索范围、反例和改变结论所需的证据。
+- `$research-opportunity-mapper Standard 比较这两条路线的可行性。` 使用完整的正式模式和领域约束。已指定的条件不重复确认。
+- `$research-opportunity-mapper Deep 帮我评估博士主线。` 追加跨领域近邻和反证检索、原文复核及结论敏感性分析。用 `--depth deep` 初始化，在清单的 `depth_review` 记录检查结果。
+
+可通过 `--quick-brief`、`--legacy-quick` 和 `--survey-evidence` 引入已授权的只读材料。结论回到原始来源核查。历史 Quick 报告保留独立身份。个人背景用 `--capability-profile`，累计设备版本用 `--capability-root`，两者仅评估研究适配性。详见[深度与导入说明](depth-and-intake.md)。
+
+以下正式研究步骤适用于 Standard 和 Deep。
+
 ## Contents（目录）
 
 - [核心逻辑](#核心逻辑)

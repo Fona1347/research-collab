@@ -1,6 +1,6 @@
 ---
 name: research-opportunity-mapper
-description: Use primarily when the user explicitly requests Research Opportunity Mapper, continues a named Mapper run, or requires a formal research-route decision with alternatives, feasibility gates, and a falsifiable roadmap. Supports landscape, focus, evidence-audit, and run-audit in physical science and engineering. Do not activate for ordinary paper search, citation checking, paper reading, journal selection, or informal discussion of research gaps.
+description: Use for explicit Quick, Standard or Deep opportunity mapping, when the user requests Research Opportunity Mapper, continues a named Mapper run, or requires a formal research-route decision with alternatives, feasibility gates, and a falsifiable roadmap. Supports landscape, focus, evidence-audit, and run-audit in physical science and engineering. Do not activate for ordinary paper search, citation checking, paper reading, journal selection, or informal discussion of research gaps.
 ---
 
 # Research Opportunity Mapper
@@ -41,7 +41,28 @@ launch through another skill. Skill maintenance, template editing and isolated
 regression tests are not research invocations: do not perform this research
 preflight or create a formal run for them.
 
-The modes below are selected only after this entry condition is met.
+## Choose depth first
+
+Read [depth and intake](references/depth-and-intake.md). Match the user's
+requested effort and decision stakes. Depth is separate from task mode,
+discovery lens and domain lens.
+
+- **Quick** for an explicit rapid opportunity screen, including the old Quick
+  alias. Return one page in chat with inspected sources, scope, assumptions,
+  zero to three candidates, the strongest rival, minimal pilot, stop condition
+  and next check. No files or formal preflight by default. Stop here.
+- **Standard** for a formal decision. Use the complete selected contract below.
+- **Deep** for a major research commitment. Add multi-round counter-search,
+  recheck decisive primary evidence and test decision sensitivity. Document the
+  actual review in `depth_review`. Preserve every Standard gate.
+
+A survey or Quick handoff can inform a formal decision. Inspect the structured
+input with `scripts/research_intake.py`. Keep its revision and limitations.
+Treat queue rows as leads until checked against the original sources.
+Historical Quick runs stay read-only under the explicit compatibility entry.
+Never turn them into formal parent runs by editing their identity.
+
+The remaining sections govern Standard and Deep only.
 
 ## Route Before Research
 
@@ -400,12 +421,12 @@ fields; they are not a ten-question user intake. A
 lens exposes missing bridges and domain confounds; it does not preselect a
 fashionable route.
 
-For this workspace, optionally load
-the user-provided optional file at profiles/local-capability-profile.md (not bundled) when the user
-wants personalized ranking or the decision concerns their documented work.
-Treat it as a dated, read-only intake prior, reconfirm current access and maturity,
-and never use it as scientific evidence. Do not rescan the user's notes unless
-the current request authorizes it.
+When personalized fit is requested, use the designated workspace background,
+verified versioned equipment summaries and actual access constraints. Read the
+[workspace fit instructions](references/depth-and-intake.md#workspace-fit).
+Fallback to the optional profiles/local-capability-profile.md only as a dated
+prior when appropriate. Keep scientific credibility separate from local fit.
+Never edit private profiles or user decisions during a research run.
 
 ## Write the Human Report
 

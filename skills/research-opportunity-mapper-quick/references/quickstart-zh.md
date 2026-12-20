@@ -1,4 +1,6 @@
-# 中文快速使用指南
+# 历史 Quick 1.2 复现指南
+
+仅供明确要求按旧规则复现的任务使用。新任务请使用 `$research-opportunity-mapper Quick`。
 
 ## 这个 Skill 解决什么问题
 
@@ -11,7 +13,7 @@
 ## 最小调用提示词
 
 ```text
-使用 $research-opportunity-mapper-quick 调研【领域】。
+使用 $research-opportunity-mapper-quick 按历史 1.2 规则复现【领域】，使用独立新目录。
 
 我要做的决策：【长期课题 / 实验室平台 / 基金方向】。
 课题组已确认能力：【工艺、材料、测量、建模、集成】。

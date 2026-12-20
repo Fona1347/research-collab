@@ -1,4 +1,6 @@
 interface:
-  display_name: "Research Opportunity Mapper — Quick"
-  short_description: "Run the original streamlined mapper workflow quickly"
-  default_prompt: "Use $research-opportunity-mapper-quick to create a quick research-opportunity map with a reader-ready report and auditable supporting artifacts."
+  display_name: "Quick Mapper (compatibility)"
+  short_description: "Open Quick scouting or inspect an old Quick run"
+  default_prompt: "Use $research-opportunity-mapper-quick for a one-page Quick decision, keeping historical files untouched."
+policy:
+  allow_implicit_invocation: false

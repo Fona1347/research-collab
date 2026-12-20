@@ -53,14 +53,14 @@
     "research-opportunity-mapper": {
       "changelog": "docs/components/research-opportunity-mapper/CHANGELOG.md",
       "source": "skills/research-opportunity-mapper/scripts/rom_contract.py",
-      "tree_sha256": "dce1397677276b2637a327dcb39aef61b86cc31431ae0f4a731c15350c2bcf55",
-      "version": "2.2.0"
+      "tree_sha256": "99e684b67d73408c33be9fc4a6298895ffb902ae5a45150c8681c0b54e64e682",
+      "version": "2.3.0"
     },
     "research-opportunity-mapper-quick": {
       "changelog": "docs/components/research-opportunity-mapper-quick/CHANGELOG.md",
       "source": "docs/components/research-opportunity-mapper-quick/CHANGELOG.md",
-      "tree_sha256": "638effdf01172926fffc6d08041a5fb12e6f74f336072110906263a6d6c4ba05",
-      "version": "1.0.1"
+      "tree_sha256": "50cf2ed44fec772c61c7b777a97e7223c8277a229859f1fd93138c65bfb36ae5",
+      "version": "2.0.0"
     },
     "sci-plot": {
       "changelog": "skills/sci-plot/CHANGELOG.md",

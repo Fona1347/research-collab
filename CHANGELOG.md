@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Mapper 2.3.0 brings Quick, Standard and Deep decisions under one entry.
+  The Quick 2.0.0 alias is explicit-only. Request legacy reproduction to
+  generate the original Quick 1.2 artifact set. Existing runs stay readable.
+
 - Research planning, reading, retrieval and figure guidance now cover competing explanations, screening and independent experimental units even when external method skills are absent. Existing Mapper manifests and plotting formats remain valid.
 
 ## v2.1.0 - 2026-12-14
