@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Adopt MITNC-1.0 for the collection and the 13 bundled Skills. Previous releases retain their original terms. Both READMEs link to the license.
+
 ## v2.1.0 - 2026-12-14
 
 - Publish [13 independently versioned Skills](docs/compatibility.md) with a generated [version index](versions.json), component histories and offline consistency checks. See the [release notes](docs/releases/v2.1.0.md).
