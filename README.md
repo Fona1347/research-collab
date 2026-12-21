@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="./LICENSE"><img src="./.github/mitnc.svg" alt="MIT + NO CLAUDE License (MITNC-1.0)" width="328"></a>
+</p>
+
 # Research Collab
 
 **Thirteen research Skills** for literature discovery, paper reading, research-route decisions, research writing, citation formatting, scientific plotting and presentation planning. Use each independently or combine them around a task, with traceable sources, reasoning and outputs.
@@ -171,4 +175,4 @@ New sources use each Skill's explicit `distribution.json` inventory; review adde
 
 Download **[v2.1.0](https://github.com/Fona1347/research-collab/releases/tag/v2.1.0)** or browse the [release notes](docs/releases/v2.1.0.md) and [component versions](versions.json). Skill and evidence-schema versions remain independent. Full-text acquisition remains experimental. Offline checks do not establish live-service or real-download success.
 
-[MIT](LICENSE), with component copyright notices and [third-party attribution](docs/sources.md) retained. Papers, real research reports, personal profiles, credentials and external runtimes are outside public distributions.
+[MITNC-1.0](./LICENSE), with component copyright notices and [third-party attribution](docs/sources.md) retained. Papers, real research reports, personal profiles, credentials and external runtimes are outside public distributions.

@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="./LICENSE"><img src="./.github/mitnc.svg" alt="MIT + NO CLAUDE License (MITNC-1.0)" width="328"></a>
+</p>
+
 # Research Collab
 
 把文献发现、论文阅读、研究方向判断、科研写作、学术引用排版、科研绘图与汇报衔接起来的 **13 个科研 Skill**。每个 Skill 都可以单独调用，保留可追溯的来源、判断依据和产物。
@@ -166,4 +170,4 @@ python scripts/skills.py check --skills-root "$skillsDir"
 
 下载 **[v2.1.0](https://github.com/Fona1347/research-collab/releases/tag/v2.1.0)**，查看[发布说明](docs/releases/v2.1.0.md)和[技能版本清单](versions.json)。各 Skill 和证据格式独立编号。全文获取继续标为实验项；离线检查通过不代表线上服务或真实下载已经验证。
 
-采用 [MIT](LICENSE)，保留组件版权与[第三方归属](docs/sources.md)。论文、真实研究报告、个人档案、凭据和外部运行环境不属于公开分发内容。
+采用 [MITNC-1.0](./LICENSE)，保留组件版权与[第三方归属](docs/sources.md)。论文、真实研究报告、个人档案、凭据和外部运行环境不属于公开分发内容。

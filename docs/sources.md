@@ -39,5 +39,6 @@ private migration logs, and local workspace fixtures are intentionally excluded.
 - K-Dense sa.* Skills, sci-select, slides planning and other local adaptations are
   not included. They remain independent companions and retain their own attribution.
 
-MIT covers the maintained collection source; it does not relicense these external
-projects, scientific papers, user data, or remote-service content.
+The [MITNC-1.0 license](../LICENSE) covers the maintained collection source.
+External projects, scientific papers, user data, and remote-service content
+retain their own terms.
