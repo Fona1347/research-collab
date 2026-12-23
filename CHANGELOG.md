@@ -4,6 +4,14 @@
 
 - Adopt MITNC-1.0 for the collection and the 13 bundled Skills. Previous releases retain their original terms. Both READMEs link to the license.
 
+- Paper Deep Reading 1.1.0 adds focused skim, deep and audit modes with optional evidence handoffs. Formal reports retain the six original checks.
+
+- Mapper 2.3.0 brings Quick, Standard and Deep decisions under one entry.
+  The Quick 2.0.0 alias is explicit-only. Request legacy reproduction to
+  generate the original Quick 1.2 artifact set. Existing runs stay readable.
+
+- Research planning, reading, retrieval and figure guidance now cover competing explanations, screening and independent experimental units even when external method skills are absent. Existing Mapper manifests and plotting formats remain valid.
+
 ## v2.1.0 - 2026-12-14
 
 - Publish [13 independently versioned Skills](docs/compatibility.md) with a generated [version index](versions.json), component histories and offline consistency checks. See the [release notes](docs/releases/v2.1.0.md).

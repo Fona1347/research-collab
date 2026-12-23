@@ -362,6 +362,7 @@ def build_upgrade_plan(
         "skill": SKILL_ID,
         "skill_version": SKILL_VERSION,
         "validator_version": VALIDATOR_VERSION,
+        "research_depth": "standard",
         "run_id": run_id,
         "domain": domain,
         "short_task_name": short_task_name,

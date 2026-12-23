@@ -2,17 +2,17 @@
 
 ## Principle
 
-Assign each companion skill a narrow epistemic role. Do not ask one skill to brainstorm, retrieve evidence, judge novelty, and select a direction in a single step. Handoffs must be artifact-based so claims remain auditable.
+Separate idea generation, retrieval and evaluation. The mapper can perform each role directly. Use available companions selectively and preserve evidence links across handoffs.
 
 ## Recommended Sequence
 
-| Stage | Lead skill | Input | Required output | Gate |
+| Stage | Lead role or tool | Input | Required output | Gate |
 |---|---|---|---|---|
 | Decision framing | `academic-research-suite-legacy` | User goal, time horizon, capability facts | Decision brief, assumptions, scope | Decision and guarantee are explicit |
-| Controlled divergence | `scientific-brainstorming` | Decision brief, capability passport | Bottleneck families, mechanism families, speculative intersections | Breadth ledger meets minimum coverage |
-| Search design | `literature-review` | Breadth ledger | Query lattice, source plan, inclusion/exclusion logic | Every branch has a search path |
+| Controlled divergence | Hypothesis generation | Decision brief, capability passport | Bottleneck families, mechanism families, speculative intersections | Breadth ledger meets minimum coverage |
+| Search design | Scoping search | Breadth ledger | Query lattice, source plan, inclusion/exclusion logic | Every branch has a search path |
 | Retrieval | `sciverse-research` | Queries and seed papers | Structured records, evidence chunks, provenance, misses | Consequential claims have retrievable sources |
-| Critical audit | `scientific-critical-thinking` | Evidence matrix and candidates | Confounds, counterclaims, baseline audit, kill criteria | Each finalist survives or is revised |
+| Critical audit | Critical appraisal | Evidence matrix and candidates | Confounds, counterclaims, baseline audit, kill criteria | Each finalist survives or is revised |
 | Question architecture | `academic-research-suite-legacy` | Surviving candidates | Research question, hypotheses, work packages, milestones | Three-month and one-year paths are coherent |
 | Final synthesis | This skill | All working artifacts | Primary reader-ready `map_report` plus map, portfolio, uncertainty register, and next actions | Reader report and audit-layer completion gates pass |
 
@@ -22,13 +22,13 @@ Assign each companion skill a narrow epistemic role. Do not ask one skill to bra
 
 Use for Socratic clarification, research-question decomposition, method architecture, and stage gates. Do not treat its generated citations as evidence unless independently retrieved and verified.
 
-### `scientific-brainstorming`
+### Hypothesis generation
 
-Use after constraints are explicit. Ask it to vary the bottleneck, state variable, control axis, readout, timescale, integration level, and benchmark. Require competing hypotheses and failure modes. It may generate candidates but cannot establish novelty or feasibility.
+Vary mechanism, timescale and readout independently. Compare each plausible combination with a simpler baseline. Predict where alternatives disagree and look for evidence against the favored option before ranking.
 
-### `literature-review`
+### Scoping search
 
-Use in scoping-review mode for opportunity maps unless an exhaustive systematic review is explicitly required. It should maintain query logs, inclusion rules, coverage, and thematic synthesis. Do not claim PRISMA-style exhaustiveness unless the actual protocol and screening were completed.
+Cover adjacent terms and negative results. Keep query dates, databases, inclusion criteria, exclusions, duplicate decisions and unresolved gaps. Reserve systematic coverage claims for a completed protocol and documented screening.
 
 ### `sciverse-research`
 
@@ -42,9 +42,9 @@ Use as the primary retrieval layer when its corpus covers the field:
 
 Save database identifiers, chunk or page locations, search date, and verification state. If Sciverse coverage is weak, add Crossref, OpenAlex, Semantic Scholar, publisher pages, arXiv, IEEE, ACM, PubMed, Lens, Google Patents, or domain databases as appropriate.
 
-### `scientific-critical-thinking`
+### Critical appraisal
 
-Use to test whether evidence supports causality, whether alternative mechanisms explain the result, whether benchmarks are fair, and whether system overhead erases device-level gains. It should produce explicit objections and tests that could resolve them.
+Compare at matched operating conditions, account for system overhead and distinguish independent samples from repeat readings. Identify the strongest rival cause and a control that could isolate it. Flag any ranking that depends on unverifiable evidence.
 
 ## Handoff Packet
 

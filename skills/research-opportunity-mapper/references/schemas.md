@@ -35,8 +35,9 @@ Every new run contains `run-manifest.json` with this shape:
 {
   "schema_version": "2.0",
   "skill": "research-opportunity-mapper",
-  "skill_version": "2.2.0",
-  "validator_version": "2.2.0",
+  "skill_version": "2.3.0",
+  "validator_version": "2.3.0",
+  "research_depth": "standard",
   "run_id": "2026-07-31-example",
   "domain": "example scientific domain",
   "short_task_name": "example",
@@ -107,10 +108,19 @@ New runs declare the exact additive workflow_contracts for their mode.
 Landscape and focus use all four shown above; evidence-audit uses
 deep-reading-handoff-v2 and coverage-tension-v2; run-audit uses an empty list.
 The field is mandatory, and missing/partial/unknown declarations never disable
-checks. New runs use current skill/validator 2.2.0 with schema 2.0. Historical
+checks. New runs use current skill/validator 2.3.0 with schema 2.0. Historical
 sealed runs retain their original declarations: daily integrity verification is
 not certification under current scientific rules. Replay old rules only by
 explicitly invoking the complete archived skill; never downgrade from a manifest.
+
+### Depth compatibility
+
+The matched 2.2.0 pair remains readable with its original fields. Mixed
+skill and validator pairs are rejected. Version 2.3.0 uses `research_depth`
+set to `standard` or `deep`. Deep requires `depth_review` with primary_checks,
+counter_search, decision_sensitivity and review_method, each recording a
+distinct check and outcome at completion. Quick briefs are separate input
+records, never a persisted run type. See [depth and intake](depth-and-intake.md).
 
 ## Routing, lens, and status fields
 

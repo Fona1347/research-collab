@@ -36,8 +36,7 @@ from rom_contract import (
     ROUTING_CONFIDENCE,
     RUN_TYPES,
     SKILL_ID,
-    SKILL_VERSION,
-    VALIDATOR_VERSION,
+    runtime_errors,
     artifact_profile,
     parse_schema_version,
     resolve_contained_file,
@@ -491,10 +490,7 @@ def _schema2_manifest_structure(
         return (name, evidence, "pass" if condition else "fail")
 
     normalized_mode = mode if isinstance(mode, str) else None
-    package_ok = (
-        manifest.get("skill_version") == SKILL_VERSION
-        and manifest.get("validator_version") == VALIDATOR_VERSION
-    ) or historical_verified
+    package_ok = not runtime_errors(manifest) or historical_verified
     identity_fields = ("run_id", "domain", "short_task_name", "language")
     identity_ok = all(
         isinstance(manifest.get(name), str) and bool(str(manifest.get(name)).strip())
@@ -785,7 +781,7 @@ def _schema2_manifest_structure(
         row(
             "package-versions",
             f"skill={manifest.get('skill_version')}; validator={manifest.get('validator_version')}; "
-            f"basis={'historical-seal-integrity' if historical_verified else 'current-package'}",
+            f"basis={'historical-seal-integrity' if historical_verified else 'supported-package'}",
             package_ok,
         ),
         row(

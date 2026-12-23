@@ -75,8 +75,8 @@ Codex loads project Skills from `.agents/skills`. In the CLI/IDE, use `$skill-na
 | Summarize evidence for a decision | [human-brief](skills/human-brief/SKILL.md) | A verdict, limits, choices and one quotable sentence |
 | Map a research group or compare several groups | [pi-card](skills/pi-card/README.md) | Group dossiers, a DOI ledger, a comparison matrix and an overview |
 | Create a Markdown note from a Zotero item | [zotero-literature-note](skills/zotero-literature-note/SKILL.md) | Traceable notes and figures |
-| Compare research directions, examine a chosen interface or audit a plan | [research-opportunity-mapper](skills/research-opportunity-mapper/SKILL.md) | Route decisions, validation plans and decision records |
-| Explore research opportunities quickly | [research-opportunity-mapper-quick](skills/research-opportunity-mapper-quick/SKILL.md) | Lightweight opportunity map |
+| Compare research directions, examine a chosen interface or audit a plan | [research-opportunity-mapper](skills/research-opportunity-mapper/SKILL.md) | Quick screening, Standard decisions and Deep review |
+| Open the old Quick name or inspect a historical run | [research-opportunity-mapper-quick](skills/research-opportunity-mapper-quick/SKILL.md) | Explicit alias with legacy 1.2 support |
 | Plot numeric research data | [sci-plot](skills/sci-plot/SKILL.md) | SVG/PDF/PNG/TIFF and export checks |
 | Turn completed reading into a presentation | [paper-presentation](skills/paper-presentation/SKILL.md) | Talk structure, speaker notes and asset plan |
 | Orchestrate authorized full-text acquisition | [literature-fulltext-acquisition](skills/literature-fulltext-acquisition/SKILL.md) | Acquisition records and explicit failure states; **experimental** |

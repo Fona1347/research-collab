@@ -2,6 +2,16 @@
 
 这个 Skill 将宽泛领域、已选方向、关键证据或既有 run，转化为可验证、可执行、可追溯的科研决策。它不是“热门方向生成器”，也不把检索未命中当成首创证明。
 
+## 先选深度
+
+- `$research-opportunity-mapper Quick 这个想法值得做一个两周的小实验吗？` 默认只在对话中交付一页判断。允许零候选，说明检索范围、反例和改变结论所需的证据。
+- `$research-opportunity-mapper Standard 比较这两条路线的可行性。` 使用完整的正式模式和领域约束。已指定的条件不重复确认。
+- `$research-opportunity-mapper Deep 帮我评估博士主线。` 追加跨领域近邻和反证检索、原文复核及结论敏感性分析。用 `--depth deep` 初始化，在清单的 `depth_review` 记录检查结果。
+
+可通过 `--quick-brief`、`--legacy-quick` 和 `--survey-evidence` 引入已授权的只读材料。结论回到原始来源核查。历史 Quick 报告保留独立身份。个人背景用 `--capability-profile`，累计设备版本用 `--capability-root`，两者仅评估研究适配性。详见[深度与导入说明](depth-and-intake.md)。
+
+以下正式研究步骤适用于 Standard 和 Deep。
+
 ## Contents（目录）
 
 - [核心逻辑](#核心逻辑)
@@ -371,9 +381,9 @@ python scripts/validate_run.py "<research-workspace>\runs\目标run" --strict
 
 ## 什么时候路由给其他工作流
 
-- 用户主要要系统综述、PRISMA 或穷尽式筛选：路由 `literature-review`；
+- 系统综述先定纳排标准，按库保留检索式、去重和筛选数量、全文排除理由与偏倚判断。可用 `research-lookup-enhanced` 辅助检索。
 - 用户主要要精读一篇或少数论文的图、表、方法与公式：路由 `paper-deep-reading`；
-- 路线已选定，需要随机化、分组、阻断、对照和测量计划：路由 `experimental-design`；
+- 路线已选定时，先明确独立实验单位、关键对照和判别阈值，再按批次分区组、随机安排测量顺序，记录失败器件与停止条件。
 - endpoint、效应、方差、层级和设计已经稳定，需要样本量/功效：路由 `statistical-power`。
 
 这些工作流的结果可以回到父 `focus` 或 `evidence-audit`，但必须保留来源、假设和 handoff，不用一段不可追溯的总结替代。详见 [orchestration.md](orchestration.md)。

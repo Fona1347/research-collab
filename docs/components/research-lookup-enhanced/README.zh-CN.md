@@ -23,7 +23,7 @@
 
 | 项目 | 当前值 |
 |---|---|
-| 项目版本 | `0.3.0` |
+| 项目版本 | `0.3.1` |
 | 运行环境 | Python `>=3.11` |
 | 唯一可编辑 Skill 源码 | `skills/research-lookup-enhanced/` |
 | 工作区发布产物 | `<workspace>/.agents/skills/research-lookup-enhanced/` |

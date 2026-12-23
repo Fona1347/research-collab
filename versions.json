@@ -29,8 +29,8 @@
     "paper-deep-reading": {
       "changelog": "docs/components/paper-deep-reading/CHANGELOG.md",
       "source": "docs/components/paper-deep-reading/CHANGELOG.md",
-      "tree_sha256": "4eb22fcd78af5f67f1ae55d2a010abcc3ea652cc83ded22482f83e0cc95f4de7",
-      "version": "1.0.0"
+      "tree_sha256": "8bbf900e14f64afbcec2df29efb40a4440e84538da2c17255d2300a7a5cc6e61",
+      "version": "1.1.0"
     },
     "paper-presentation": {
       "changelog": "docs/components/paper-presentation/CHANGELOG.md",
@@ -47,26 +47,26 @@
     "research-lookup-enhanced": {
       "changelog": "docs/components/research-lookup-enhanced/CHANGELOG.md",
       "source": "docs/components/research-lookup-enhanced/pyproject.toml",
-      "tree_sha256": "935214516b4e24d6e2d658431d18391d6f31b8940e32410b462bb4f9b5de4c6e",
-      "version": "0.3.0"
+      "tree_sha256": "95e76531d8a8b9867f6118ad7ddb7ef78aadbd1a0dcfec3aaa458fced75f3ee6",
+      "version": "0.3.1"
     },
     "research-opportunity-mapper": {
       "changelog": "docs/components/research-opportunity-mapper/CHANGELOG.md",
       "source": "skills/research-opportunity-mapper/scripts/rom_contract.py",
-      "tree_sha256": "4ea770d63fc59e3611f9f95647c8e5fe970927ec7cbe0561d03c1821ee7d4819",
-      "version": "2.2.0"
+      "tree_sha256": "7cb518e1037dbb0138ebe0292bb114fd08d040b5d674187b4d41572182f27931",
+      "version": "2.3.0"
     },
     "research-opportunity-mapper-quick": {
       "changelog": "docs/components/research-opportunity-mapper-quick/CHANGELOG.md",
       "source": "docs/components/research-opportunity-mapper-quick/CHANGELOG.md",
-      "tree_sha256": "86ddadd652425cd68f8deef0fb53a7e56a3378bf2541977aa8b56153bf857cca",
-      "version": "1.0.0"
+      "tree_sha256": "2c8c5543e671e0b1341d0b558bad24557dbdd9a6419353b5230b252959f66554",
+      "version": "2.0.0"
     },
     "sci-plot": {
       "changelog": "skills/sci-plot/CHANGELOG.md",
       "source": "skills/sci-plot/pyproject.toml",
-      "tree_sha256": "5d42c1b7fba1c09bafd0a6b719491020f963051c4b461945e938211c96c9a354",
-      "version": "0.3.2"
+      "tree_sha256": "deb31956785731a4c420f7ceb5fca5628063377289f8b84ade700d39ad89fdde",
+      "version": "0.3.3"
     },
     "sciverse-research": {
       "changelog": "docs/components/sciverse-research/CHANGELOG.md",
