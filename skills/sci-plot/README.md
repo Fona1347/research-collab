@@ -7,7 +7,7 @@ SciencePlots 是默认启用的核心样式依赖，并通过 `no-latex` 兼容�
 
 本次版本的重点变化见 [CHANGELOG.md](CHANGELOG.md)。
 
-Sci Plot 0.3.2 提供共享科研绘图入口。常用图使用 JSON 规格，复杂统计图、机器学习评估、
+Sci Plot 0.3.3 提供共享科研绘图入口。常用图使用 JSON 规格，复杂统计图、机器学习评估、
 二维场和 3D 图使用 Python。两条路径共用 `export_and_audit`，交付图片、输入/代码/
 输出哈希及检查记录。现有自定义 Matplotlib Figure 可以直接接入，无需重写样式。
 
@@ -231,7 +231,7 @@ TOML 字符串而自动安装、发现或运行。
 | `exploratory-data-analysis` | 用户明确要求全面探索、质量诊断或选图建议 | 可选；普通 `inspect-data` 不触发 |
 | `statistical-analysis` | 已有数据需要检验、回归、效应量、置信区间或显著性 | 可选；先分析，后绘图 |
 | `statistical-power` | 样本量、power、MDE 或 power curve | 可选；向 Sci Plot 交付数值表 |
-| `experimental-design` | 数据采集前的随机化、分组、阻断或 DOE | 独立上游流程；仅在明确请求时使用 |
+| 实验设计 | 采集前明确独立实验单位、对照、区组和随机分配顺序 | 仅在明确请求时规划，区分重复读数和独立样本 |
 | `nature-figure` | 投稿级、多面板或指定期刊的最终审查 | 可选；基础 QA 仍由 Sci Plot 完成 |
 | `scientific-visualization` | 用户明确点名且需要其专有参考内容 | 不设为默认路由，避免与 Sci Plot / `nature-figure` 重叠 |
 

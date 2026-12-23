@@ -10,7 +10,9 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Sequence
 
+from research_intake import prepare_inputs, validate_snapshot
 from rom_contract import (
+    DEPTH_REVIEWS,
     CAPABILITY_ID_PATTERN,
     CLAIM_ID_PATTERN,
     DISCOVERY_LENSES,
@@ -58,6 +60,13 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description="Initialize a schema-2 research opportunity mapping run."
     )
+    parser.add_argument("--depth", choices=("standard", "deep"), default="standard",
+                        help="Formal depth. For chat-first Quick, use research_intake.py quick.")
+    parser.add_argument("--survey-evidence", type=Path, help="Checked survey-evidence/1 file for review.")
+    parser.add_argument("--quick-brief", type=Path, help="Read-only mapper-scout/1 file.")
+    parser.add_argument("--legacy-quick", type=Path, help="Prior Quick 1.2 manifest as context only.")
+    parser.add_argument("--capability-root", type=Path,
+                        help="Explicit cumulative version folder, such as equipment/v2.")
     parser.add_argument("--domain", required=True, help="Domain or decision topic.")
     parser.add_argument(
         "--output", required=True, type=Path, help="Parent directory for the new run."
@@ -277,11 +286,13 @@ def initialize_run(
     if args.mode == "run-audit" and parent is None:
         raise ContractError("run-audit requires --parent-run")
 
+    intake = prepare_inputs(args, workspace_root, clock.as_of_date)
     context_sources = build_context_sources(
-        args.context_source,
+        [*args.context_source, *(f"{role}={path}" for role, path, _ in intake)],
         capability_profile=args.capability_profile,
         workspace_root=workspace_root,
     )
+    validate_snapshot(intake, context_sources, workspace_root)
     if args.mode == "evidence-audit" and parent is None and not context_sources:
         raise ContractError(
             "evidence-audit requires --parent-run, --context-source, or --capability-profile"
@@ -382,6 +393,7 @@ def initialize_run(
         "language": args.language.strip(),
         "created_at": clock.created_at.isoformat(),
         "as_of_date": clock.as_of_date.isoformat(),
+        "research_depth": args.depth,
         "task_mode": args.mode,
         "run_type": args.mode,
         "discovery_lens": args.lens,
@@ -419,6 +431,8 @@ def initialize_run(
         "artifact_files": list(rendered_files),
         "artifact_roles": artifact_roles,
     }
+    if args.depth == "deep":
+        manifest["depth_review"] = dict.fromkeys(DEPTH_REVIEWS)
     manifest_text = json_text(manifest)
 
     try:
@@ -439,7 +453,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     args = parse_args(argv)
     try:
         target = initialize_run(args)
-    except ContractError as exc:
+    except (ContractError, OSError, RuntimeError) as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 2
     print(target)

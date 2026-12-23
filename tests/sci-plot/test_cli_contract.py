@@ -24,7 +24,7 @@ class CliContractTests(unittest.TestCase):
     def test_entry_point_and_skill_identity(self) -> None:
         with (REPOSITORY_ROOT / "pyproject.toml").open("rb") as handle:
             project = tomllib.load(handle)
-        self.assertEqual(project["project"]["version"], "0.3.2")
+        self.assertEqual(project["project"]["version"], "0.3.3")
         self.assertIn("SciencePlots>=2.1,<3", project["project"]["dependencies"])
         self.assertEqual(project["project"]["scripts"]["sci-plot"], "sci_plot.cli:main")
         self.assertEqual(project["project"]["readme"], "README.md")
@@ -65,7 +65,6 @@ class CliContractTests(unittest.TestCase):
             encoding="utf-8"
         )
         for canonical_name in (
-            "experimental-design",
             "exploratory-data-analysis",
             "nature-figure",
             "scientific-visualization",
@@ -73,6 +72,9 @@ class CliContractTests(unittest.TestCase):
             "statistical-power",
         ):
             self.assertIn(f"`{canonical_name}`", routing)
+        self.assertNotIn("`experimental-design`", routing)
+        self.assertIn("independent units", routing)
+        self.assertIn("realized group counts", routing)
         defaults = (REPOSITORY_ROOT / "config" / "defaults.toml").read_text(
             encoding="utf-8"
         )

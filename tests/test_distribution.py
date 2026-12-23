@@ -15,6 +15,24 @@ collection = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(collection)
 
 
+class WorkflowRoutingTests(unittest.TestCase):
+    def test_research_methods_do_not_require_external_method_packages(self):
+        # Check distributed instructions, including localized guides and routing tables.
+        for name in ("research-opportunity-mapper", "research-opportunity-mapper-quick",
+                     "research-lookup-enhanced", "paper-deep-reading", "sci-plot"):
+            root = ROOT / "skills" / name
+            files = json.loads((root / "distribution.json").read_text(encoding="utf-8"))["files"]
+            self.assertIn("SKILL.md", files)
+            for filename in files:
+                if not filename.endswith(".md") or filename.endswith("CHANGELOG.md"):
+                    continue
+                with self.subTest(skill=name, file=filename):
+                    self.assertNotRegex(
+                        (root / filename).read_text(encoding="utf-8"),
+                        r"`(?:experimental-design|literature-review|scientific-brainstorming|scientific-critical-thinking)`",
+                    )
+
+
 class DistributionTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory(prefix="research collab ")

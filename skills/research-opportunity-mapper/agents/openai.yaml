@@ -1,4 +1,4 @@
 interface:
   display_name: "Research Opportunity Mapper"
-  short_description: "Route research questions into auditable plans"
-  default_prompt: "Use $research-opportunity-mapper to recommend a task mode, discovery lens, and domain lens from my context, briefly explain each choice, and ask me to confirm before research."
+  short_description: "Scout a route or audit a formal research decision"
+  default_prompt: "Use $research-opportunity-mapper and select Quick, Standard or Deep. For a formal run, confirm inferred task and lens choices before research."

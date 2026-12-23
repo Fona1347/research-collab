@@ -20,8 +20,8 @@ from typing import Iterable, Mapping, Sequence
 
 SCHEMA_VERSION = "2.0"
 SKILL_ID = "research-opportunity-mapper"
-SKILL_VERSION = "2.2.0"
-VALIDATOR_VERSION = "2.2.0"
+SKILL_VERSION = "2.3.0"
+VALIDATOR_VERSION = "2.3.0"
 
 WORKFLOW_CONTRACTS_BY_MODE: Mapping[str, tuple[str, ...]] = {
     "landscape": (
@@ -228,6 +228,38 @@ ID_DEFINITION_MARKER_ROLES: Mapping[str, frozenset[str]] = {
 
 class ContractError(ValueError):
     """Raised when an input violates the persisted-run contract."""
+
+DEPTH_REVIEWS = ("primary_checks", "counter_search", "decision_sensitivity", "review_method")
+
+
+def runtime_errors(manifest: Mapping[str, object]) -> list[str]:
+    """Keep the matched previous schema-2 pair. Reject hybrids and unreviewed Deep runs."""
+    pair = (manifest.get("skill_version"), manifest.get("validator_version"))
+    if pair == ("2.2.0", "2.2.0") and not {"research_depth", "depth_review"}.intersection(manifest):
+        return []
+    errors: list[str] = []
+    if pair != (SKILL_VERSION, VALIDATOR_VERSION):
+        errors.append("skill_version and validator_version must be a supported matching pair")
+    depth = manifest.get("research_depth")
+    if depth not in ("standard", "deep"):
+        errors.append("research_depth must be standard or deep for a formal run")
+    review = manifest.get("depth_review")
+    if depth == "deep":
+        if not isinstance(review, dict) or set(review) != set(DEPTH_REVIEWS):
+            errors.append("Deep runs require depth_review fields: " + ", ".join(DEPTH_REVIEWS))
+        elif manifest.get("completion_status") == "complete":
+            recorded = set()
+            for field_name in DEPTH_REVIEWS:
+                raw = review.get(field_name)
+                value = _strip_unicode_format_controls(raw).strip().casefold() if isinstance(raw, str) else ""
+                if (len(value) < 6 or value in recorded or value in {"unknown", "pending", "not checked"}
+                        or re.search(r"\\b(?:tbd|todo)\\b|待填", value)):
+                    errors.append(f"Deep depth_review.{field_name} requires a distinct check and outcome")
+                recorded.add(value)
+    elif review is not None:
+        errors.append("Only Deep runs can declare depth_review")
+    return errors
+
 
 def _strip_unicode_format_controls(value: str) -> str:
     normalized = unicodedata.normalize("NFKC", value)

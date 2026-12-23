@@ -1358,6 +1358,7 @@ def make_run(
         "skill": "research-opportunity-mapper",
         "skill_version": SKILL_VERSION,
         "validator_version": VALIDATOR_VERSION,
+        "research_depth": "standard",
         "run_id": run_id,
         "domain": domain or ("bio-inspired continual-learning hardware" if bio else "bounded physical research opportunity"),
         "short_task_name": "fixture",

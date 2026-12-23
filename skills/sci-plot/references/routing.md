@@ -37,12 +37,12 @@ Basic data validation, deterministic plotting, export safety, and lightweight QA
 always remain inside Sci Plot. Compose another Skill only when the user's requested
 work crosses one of the following boundaries.
 
-| Canonical Skill | Compose when | Result Sci Plot should consume | Default |
+| Capability or optional Skill | Compose when | Result Sci Plot should consume | Default |
 |---|---|---|---|
 | `exploratory-data-analysis` | The user asks for comprehensive exploration, data-quality diagnosis, anomaly review, or advice on which figure to make | Data profile, limitations, and a recommended mapping/spec; write a report only to a user-approved location | Off |
 | `statistical-analysis` | Collected data require a test, model, regression, effect size, confidence/credible interval, multiple-testing correction, or significance annotation | Structured estimates, interval definition, test name, exact/adjusted p-values, effect sizes, sample sizes, and plot-ready derived values | Off |
 | `statistical-power` | The primary request is sample size, power, MDE, sensitivity analysis, or a power curve | Assumptions plus a numeric table of n/effect size/power; Sci Plot owns the final visual style and export | Off |
-| `experimental-design` | The request concerns pre-collection randomization, blocking, allocation, factorial/DOE, or run order | A design/allocation table and provenance; visualization is optional and downstream | Off |
+| Study design | The user requests pre-collection design or allocation | Record independent units, controls, blocking factors, randomization seed and realized group counts. Keep repeat readings distinct from independent replicates. Plot only if requested. | Off |
 | `nature-figure` | The user requests a submission-grade, journal-specific, multi-panel, or final manuscript audit | A QA/audit result and explicit corrections; Sci Plot's Python backend is already selected when the workflows are composed | Off |
 | `scientific-visualization` | The user explicitly requests this Skill or needs unique material not covered by Sci Plot or `nature-figure` | Advisory material only, subject to Sci Plot's safety and statistical-integrity rules | Off |
 

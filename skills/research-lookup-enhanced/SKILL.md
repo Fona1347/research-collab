@@ -243,8 +243,24 @@ selection, output fields, remote-upload gates, or MinerU output normalization.
   for provenance, but omit them from ordinary paper shortlists unless requested.
 - Map factual statements to a reference ID and source excerpt locator.
 - Do not present external evidence as the user's own Results.
-- Use `literature-review` for PRISMA screening, exclusions, and formal risk-of-bias
-  workflows.
+
+### When the user needs a systematic review
+
+1. Define the population or system, intervention, comparator, outcomes, cutoff
+   date and inclusion/exclusion criteria before screening. Log protocol changes.
+2. Keep each database, exact query, date, filters, result count and truncation.
+   Search alternative terminology, null results and contradictory findings.
+   Keep inaccessible papers visible as unresolved.
+3. Track duplicate records separately from multiple reports of one study.
+   Reconcile records screened, full texts assessed, reasons for exclusion and
+   included studies. Identify stages actually reviewed independently.
+4. Assess selection, confounding, missing data, measurement and selective
+   reporting by outcome. Check whether studies share samples or datasets.
+   Compare effects only under compatible definitions and conditions. Explain
+   gaps and sensitivity to high-risk evidence before drawing conclusions.
+
+These are review steps performed by the analyst. The retrieval CLI alone
+cannot certify screening, completeness or a risk-of-bias judgment.
 
 ## Optional Sciverse handoff
 

@@ -28,8 +28,7 @@ from rom_contract import (
     ROUTING_CONFIDENCE,
     RUN_TYPES,
     SKILL_ID,
-    SKILL_VERSION,
-    VALIDATOR_VERSION,
+    runtime_errors,
     WORKFLOW_CONTRACTS_BY_MODE,
     ContractError,
     artifact_profile,
@@ -1666,16 +1665,8 @@ def _validate_v2_manifest_metadata(
     *,
     mode: str,
 ) -> None:
-    report.check(
-        manifest.get("skill_version") == SKILL_VERSION,
-        f"Manifest skill_version is {SKILL_VERSION}",
-        f"skill_version must be {SKILL_VERSION}",
-    )
-    report.check(
-        manifest.get("validator_version") == VALIDATOR_VERSION,
-        f"Manifest validator_version is {VALIDATOR_VERSION}",
-        f"validator_version must be {VALIDATOR_VERSION}",
-    )
+    errors = runtime_errors(manifest)
+    report.check(not errors, "Manifest package pair and research depth are valid", " / ".join(errors))
     for field_name in ("run_id", "domain", "short_task_name", "language"):
         value = manifest.get(field_name)
         report.check(
