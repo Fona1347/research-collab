@@ -168,6 +168,6 @@ python scripts/skills.py check --skills-root "$skillsDir"
 
 ## 状态与许可
 
-下载 **[v2.1.0](https://github.com/Fona1347/research-collab/releases/tag/v2.1.0)**，查看[发布说明](docs/releases/v2.1.0.md)和[技能版本清单](versions.json)。各 Skill 和证据格式独立编号。全文获取继续标为实验项；离线检查通过不代表线上服务或真实下载已经验证。
+下载 **[v2.2.0](https://github.com/Fona1347/research-collab/releases/tag/v2.2.0)**，查看[发布说明](docs/releases/v2.2.0.md)和[技能版本清单](versions.json)。各 Skill 和证据格式独立编号。全文获取继续标为实验项；离线检查通过不代表线上服务或真实下载已经验证。
 
 采用 [MITNC-1.0](./LICENSE)，保留组件版权与[第三方归属](docs/sources.md)。论文、真实研究报告、个人档案、凭据和外部运行环境不属于公开分发内容。
