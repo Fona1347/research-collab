@@ -2,15 +2,23 @@
 
 ## Unreleased
 
-- Adopt MITNC-1.0 for the collection and the 13 bundled Skills. Previous releases retain their original terms. Both READMEs link to the license.
+## v2.2.0 - 2026-12-23
 
-- Paper Deep Reading 1.1.0 adds focused skim, deep and audit modes with optional evidence handoffs. Formal reports retain the six original checks.
-
-- Mapper 2.3.0 brings Quick, Standard and Deep decisions under one entry.
-  The Quick 2.0.0 alias is explicit-only. Request legacy reproduction to
-  generate the original Quick 1.2 artifact set. Existing runs stay readable.
-
-- Research planning, reading, retrieval and figure guidance now cover competing explanations, screening and independent experimental units even when external method skills are absent. Existing Mapper manifests and plotting formats remain valid.
+- Mapper 2.3.0 offers Quick, Standard and Deep from the same entry point. It can
+  import a prior survey for verification and assess local fit separately from
+  the strength of the evidence.
+- **Quick 2.0.0 changes the default output.** Explicit use of the old Skill name
+  now returns a short assessment in chat. To reproduce the original artifacts,
+  request legacy Quick 1.2 reproduction in a fresh directory. Existing Quick 1.2
+  runs remain readable.
+- Paper Deep Reading 1.1.0 supports skim, deep and audit modes. Its handoff
+  distinguishes selected passages, full reading and visual checks. Formal
+  reports retain the six original checks.
+- Research Lookup 0.3.1 documents screening and study linkage. Sci-Plot 0.3.3
+  distinguishes independent experimental units from repeated measurements.
+  Core checks remain available without optional methodology Skills.
+- The collection and all 13 bundled Skills adopt MITNC-1.0. Previous releases
+  retain their original terms. See the [release notes](docs/releases/v2.2.0.md).
 
 ## v2.1.0 - 2026-12-14
 

@@ -173,6 +173,6 @@ New sources use each Skill's explicit `distribution.json` inventory; review adde
 
 ## Status and license
 
-Download **[v2.1.0](https://github.com/Fona1347/research-collab/releases/tag/v2.1.0)** or browse the [release notes](docs/releases/v2.1.0.md) and [component versions](versions.json). Skill and evidence-schema versions remain independent. Full-text acquisition remains experimental. Offline checks do not establish live-service or real-download success.
+Download **[v2.2.0](https://github.com/Fona1347/research-collab/releases/tag/v2.2.0)** or browse the [release notes](docs/releases/v2.2.0.md) and [component versions](versions.json). Skill and evidence-schema versions remain independent. Full-text acquisition remains experimental. Offline checks do not establish live-service or real-download success.
 
 [MITNC-1.0](./LICENSE), with component copyright notices and [third-party attribution](docs/sources.md) retained. Papers, real research reports, personal profiles, credentials and external runtimes are outside public distributions.
